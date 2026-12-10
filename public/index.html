@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PMB Online - Pendaftaran Mahasiswa Baru</title>
+   <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/scroll-reset.js" defer></script>
+    <script src="/js/nav.js" defer></script>
+    <script src="/js/scroll-reveal.js" defer></script>
+</head>
+<body>
+
+    <!-- Navigasi -->
+    <header>
+        <div class="logo">PMB KAMPUS <span>2027/2028</span></div>
+        <nav>
+            <a href="/#home" aria-current="page">Home</a>
+            <details class="nav-dropdown">
+                <summary>Info PMB</summary>
+                <div class="nav-dropdown-menu">
+                    <a href="/program-studi.html">Program Studi</a>
+                    <a href="/biaya.html">Biaya Kuliah</a>
+                    <a href="/rpl.html">Program RPL</a>
+                    <a href="/#jadwal">Jadwal Pendaftaran</a>
+                    <a href="/#alur">Alur Pendaftaran</a>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfvB9U4E2m_LwR2J-Ted97Fp2P2p7KSf-PXfUWiD4v58hj1pQ/viewform" target="_blank" rel="noopener noreferrer">Beasiswa KIP</a>
+                </div>
+            </details>
+            <a href="/#pendaftaran">Daftar</a>
+            <a href="/kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <!-- Bagian Utama (Hero) -->
+    <section class="hero" id="home" aria-label="Informasi Penerimaan Mahasiswa Baru">
+        <article class="hero-slide hero-slide-campus is-active" aria-hidden="false">
+            <div class="hero-content">
+                <div class="hero-badge">Penerimaan Mahasiswa Baru 2027/2028</div>
+                <h1>Wujudkan Masa Depan Akademikmu Bersama Kami</h1>
+                <p>Penerimaan Mahasiswa Baru Tahun Akademik 2027/2028. Dapatkan informasi jurusan, biaya kuliah, dan beasiswa dengan mudah.</p>
+                <div class="hero-actions">
+                    <a href="#pendaftaran" class="btn-primary">Daftar Sekarang</a>
+                    <a href="/program-studi.html" class="hero-secondary-link">Jelajahi Program Studi <span aria-hidden="true">&rarr;</span></a>
+                </div>
+            </div>
+            <div class="hero-photo-placeholder">
+                <img class="hero-photo-image" src="/img/class.jpeg" alt="Mahasiswa Universitas Muhammadiyah Banten berfoto di depan kampus" fetchpriority="high">
+                <span class="hero-photo-caption">Kebersamaan mahasiswa UMBanten</span>
+            </div>
+        </article>
+        <article class="hero-slide hero-slide-students" aria-hidden="true">
+            <div class="hero-content">
+                <div class="hero-badge">Kenali Kehidupan Kampus</div>
+                <h1>Mulai Langkahmu Bersama Kami</h1>
+                <p>Temukan lingkungan belajar yang suportif dan tumbuh bersama komunitas kampus kami.</p>
+                <div class="hero-actions">
+                    <a href="/program-studi.html" class="btn-primary">Lihat Program Studi</a>
+                    <a href="#alur" class="hero-secondary-link">Cara mendaftar <span aria-hidden="true">&rarr;</span></a>
+                </div>
+            </div>
+            <div class="hero-photo-placeholder">
+                <img class="hero-photo-image" src="/img/class1.jpeg" alt="Mahasiswa Universitas Muhammadiyah Banten berfoto bersama di area kampus" loading="lazy" decoding="async">
+                <span class="hero-photo-caption">Suasana mahasiswa di kampus</span>
+            </div>
+        </article>
+        <button class="hero-arrow hero-prev" type="button" aria-label="Slide sebelumnya">&lsaquo;</button>
+        <button class="hero-arrow hero-next" type="button" aria-label="Slide berikutnya">&rsaquo;</button>
+        <div class="hero-indicators" aria-label="Pilih slide">
+            <button class="hero-indicator is-active" type="button" aria-label="Tampilkan slide 1" aria-current="true"></button>
+            <button class="hero-indicator" type="button" aria-label="Tampilkan slide 2" aria-current="false"></button>
+        </div>
+    </section>
+
+    <section class="quick-facts" aria-label="Informasi singkat PMB">
+        <div class="quick-fact">
+            <span class="quick-fact-number">2027<span>/28</span></span>
+            <span class="quick-fact-label">Tahun Akademik</span>
+        </div>
+        <div class="quick-fact">
+            <span class="quick-fact-number">3</span>
+            <span class="quick-fact-label">Pilihan Fakultas</span>
+        </div>
+        <div class="quick-fact">
+            <span class="quick-fact-number">Online</span>
+            <span class="quick-fact-label">Pendaftaran Mudah</span>
+        </div>
+        <a class="quick-fact-link" href="#jadwal">Lihat informasi PMB <span aria-hidden="true">&rarr;</span></a>
+    </section>
+
+    <section class="campus-intro" id="tentang">
+        <img class="campus-photo" src="/img/class2.jpeg" alt="Mahasiswa Universitas Muhammadiyah Banten berkumpul di area kampus" loading="lazy" decoding="async">
+        <div class="campus-intro-copy">
+            <span class="campus-eyebrow">Informasi PMB</span>
+            <h2>Kenali Universitas Muhammadiyah Banten</h2>
+            <p>Selamat datang di halaman Penerimaan Mahasiswa Baru Universitas Muhammadiyah Banten. Di sini kamu bisa mengenal fakultas dan program studi, melihat jadwal pendaftaran, serta mempelajari langkah-langkah untuk memulai proses pendaftaran.</p>
+            <p>Jelajahi informasi yang tersedia dan pilih program studi yang sesuai dengan minat serta rencana masa depanmu.</p>
+            <div class="campus-intro-actions">
+                <a href="#fakultas" class="btn-primary">Jelajahi Fakultas</a>
+                <a href="#jadwal" class="campus-text-link">Lihat Jadwal Pendaftaran</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="rpl-home-section" aria-labelledby="rpl-home-title">
+        <div class="rpl-home-copy">
+            <span class="rpl-home-badge">Rekognisi Pembelajaran Lampau (RPL) UMBanten</span>
+            <h2 id="rpl-home-title">Program RPL S.Kom – Lulus Sarjana Dalam 1,5 Tahun!</h2>
+            <p>Punya pengalaman kerja di bidang komputer atau IT, tapi belum punya gelar sarjana? Ubah pengalaman kariermu menjadi gelar S.Kom melalui Program RPL di Universitas Muhammadiyah Banten.</p>
+            <ul class="rpl-home-highlights" aria-label="Keunggulan Program RPL">
+                <li>Lulus &plusmn; 1,5 Tahun</li>
+                <li>Gelar S.Kom Resmi</li>
+                <li>Konversi Pengalaman Kerja</li>
+            </ul>
+            <div class="rpl-home-explain">
+                <h3>Apa itu RPL?</h3>
+                <p>Rekognisi Pembelajaran Lampau (RPL) adalah pengakuan atas pengetahuan dan keterampilan dari pengalaman kerja, pelatihan, kursus, maupun sertifikasi sehingga studi S.Kom lebih hemat waktu, tenaga, dan biaya secara legal dan diakui.</p>
+            </div>
+            <div class="campus-intro-actions">
+                <a href="/rpl.html" class="btn-primary rpl-home-cta">Pelajari Alur RPL <span aria-hidden="true">&rarr;</span></a>
+                <a href="https://bit.ly/PendaftaranRPL_UMBanten" class="rpl-secondary-button rpl-home-secondary" target="_blank" rel="noopener noreferrer">Isi Formulir RPL <span aria-hidden="true">&#8599;</span></a>
+            </div>
+        </div>
+        <div class="rpl-home-poster-wrap">
+            <div class="rpl-poster-frame">
+                <img class="rpl-home-poster" src="/img/rpl-poster.png" alt="Poster Penerimaan Mahasiswa RPL Universitas Muhammadiyah Banten" loading="lazy" decoding="async">
+            </div>
+            <p class="rpl-material-note">Informasi biaya dan kontak pada poster dapat berubah. Konfirmasikan ketentuan pendaftaran terbaru kepada panitia PMB.</p>
+        </div>
+    </section>
+
+    <section class="why-campus-section">
+        <div class="section-title">
+            <span class="campus-eyebrow">Langkah pertamamu dimulai di sini</span>
+            <h2>Belajar, bertumbuh, dan menyiapkan masa depan</h2>
+            <p>Temukan lingkungan dan bidang studi yang mendukung tujuanmu.</p>
+        </div>
+        <div class="why-campus-grid">
+            <article class="why-campus-card">
+                <span class="why-campus-number">01</span>
+                <h3>Pilihan bidang beragam</h3>
+                <p>Kenali program studi dari bidang teknologi, pendidikan, bahasa, hingga kesehatan.</p>
+            </article>
+            <article class="why-campus-card">
+                <span class="why-campus-number">02</span>
+                <h3>Informasi lebih mudah</h3>
+                <p>Akses jadwal, biaya, dan panduan pendaftaran dalam satu halaman.</p>
+            </article>
+            <article class="why-campus-card">
+                <span class="why-campus-number">03</span>
+                <h3>Ada yang siap membantu</h3>
+                <p>Tanyakan hal seputar PMB melalui Asisten Virtual yang tersedia di halaman ini.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Pilihan Fakultas -->
+    <section id="fakultas">
+        <div class="section-title">
+            <h2>Pilihan Fakultas</h2>
+            <p>Kenali fakultas dan program studi yang tersedia.</p>
+        </div>
+        <div class="grid-3">
+            <article class="card faculty-card">
+                <div class="faculty-photo-placeholder" role="img" aria-label="Area foto Fakultas Teknik dan Ilmu Komputer"><span>Area foto fakultas</span></div>
+                <h3>Fakultas Teknik dan Ilmu Komputer</h3>
+                <p>Program studi di bidang teknologi informasi dan teknik.</p>
+                <a href="/program-studi.html#faculty-computer" class="btn-primary">Lihat Program Studi</a>
+            </article>
+            <article class="card faculty-card">
+                <div class="faculty-photo-placeholder faculty-photo-placeholder-education" role="img" aria-label="Area foto Fakultas Pendidikan dan Ilmu Bahasa"><span>Area foto fakultas</span></div>
+                <h3>Fakultas Pendidikan dan Ilmu Bahasa</h3>
+                <p>Program studi di bidang pendidikan dan bahasa.</p>
+                <a href="/program-studi.html#faculty-education" class="btn-primary">Lihat Program Studi</a>
+            </article>
+            <article class="card faculty-card">
+                <div class="faculty-photo-placeholder faculty-photo-placeholder-health" role="img" aria-label="Area foto Fakultas Kesehatan"><span>Area foto fakultas</span></div>
+                <h3>Fakultas Kesehatan</h3>
+                <p>Program studi di bidang kesehatan.</p>
+                <a href="/program-studi.html#faculty-health" class="btn-primary">Lihat Program Studi</a>
+            </article>
+        </div>
+    </section>
+
+    <!-- Jadwal Gelombang -->
+    <section id="jadwal" class="schedule-section">
+        <div class="section-title">
+            <span class="campus-eyebrow">Jadwal PMB</span>
+            <h2>Jadwal Gelombang Pendaftaran</h2>
+            <p>Catat tanggal penting penerimaan mahasiswa baru</p>
+        </div>
+        <div class="grid-3">
+            <div class="card schedule-card-active">
+                <span class="card-tag">Gelombang 1 (Aktif)</span>
+                <h3>Januari – Maret 2026</h3>
+                <p>Potongan biaya pendaftaran 50% dan bebas tes tulis bagi jalur prestasi rapor.</p>
+            </div>
+            <div class="card">
+                <span class="card-tag">Gelombang 2</span>
+                <h3>April – Juni 2026</h3>
+                <p>Jalur reguler tes berbasis komputer (CBT) dan seleksi berkas akademik.</p>
+            </div>
+            <div class="card">
+                <span class="card-tag">Gelombang 3</span>
+                <h3>Juli – Agustus 2026</h3>
+                <p>Kesempatan terakhir pendaftaran sebelum masa orientasi mahasiswa baru dimulai.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="registration-links" id="pendaftaran" aria-labelledby="registration-links-title">
+        <div class="section-title">
+            <span class="campus-eyebrow">Link Pendaftaran</span>
+            <h2 id="registration-links-title">Pendaftaran Mahasiswa</h2>
+            <p>Pilih jalur pendaftaran yang sesuai untuk melihat informasi dan formulirnya.</p>
+        </div>
+        <div class="registration-link-grid">
+            <a class="registration-link-card registration-card-regular" href="#pendaftaran" aria-label="Link Pendaftaran Reguler (segera tersedia)">
+                <div class="registration-card-top">
+                    <span class="registration-icon-badge" aria-hidden="true">
+                        <svg class="registration-link-icon" viewBox="0 0 24 24">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <path d="M14 2v6h6"></path>
+                            <path d="M8 13h8"></path>
+                            <path d="M8 17h5"></path>
+                        </svg>
+                    </span>
+                    <span class="registration-card-tag">Jalur Umum</span>
+                </div>
+                <h3>Link Pendaftaran Reguler</h3>
+                <p class="registration-card-desc">Pendaftaran mahasiswa baru S1 reguler. Tautan formulir akan segera diperbarui.</p>
+                <span class="registration-card-cta registration-card-cta-muted">Segera Tersedia</span>
+            </a>
+            <a class="registration-link-card registration-card-kip" href="https://docs.google.com/forms/d/e/1FAIpQLSfvB9U4E2m_LwR2J-Ted97Fp2P2p7KSf-PXfUWiD4v58hj1pQ/viewform" target="_blank" rel="noopener noreferrer" aria-label="Link Pendaftaran KIP">
+                <div class="registration-card-top">
+                    <span class="registration-icon-badge" aria-hidden="true">
+                        <svg class="registration-link-icon" viewBox="0 0 24 24">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                        </svg>
+                    </span>
+                    <span class="registration-card-tag">Beasiswa</span>
+                </div>
+                <h3>Link Pendaftaran KIP</h3>
+                <p class="registration-card-desc">Ajukan program beasiswa KIP Kuliah melalui formulir pendaftaran resmi.</p>
+                <span class="registration-card-cta">Isi Formulir KIP <span aria-hidden="true">&#8599;</span></span>
+            </a>
+            <a class="registration-link-card registration-card-rpl" href="/rpl.html" aria-label="Informasi dan formulir pendaftaran RPL">
+                <div class="registration-card-top">
+                    <span class="registration-icon-badge" aria-hidden="true">
+                        <svg class="registration-link-icon" viewBox="0 0 24 24">
+                            <circle cx="12" cy="8" r="5"></circle>
+                            <path d="m8.21 13.89-1.21 8.11 5-3 5 3-1.21-8.12"></path>
+                        </svg>
+                    </span>
+                    <span class="registration-card-tag">Pengalaman Kerja</span>
+                </div>
+                <h3>Informasi &amp; Formulir RPL</h3>
+                <p class="registration-card-desc">Konversi pengalaman kerja atau kuliah sebelumnya ke jenjang Sarjana.</p>
+                <span class="registration-card-cta">Pelajari &amp; Daftar <span aria-hidden="true">&rarr;</span></span>
+            </a>
+        </div>
+        <p class="registration-links-closing">Mari raih masa depan gemilang bersama Universitas Muhammadiyah Banten.</p>
+    </section>
+
+    <!-- Alur Pendaftaran -->
+    <section id="alur" class="registration-section">
+        <div class="alur-box">
+            <div class="section-title alur-title">
+                <h2>Alur Pendaftaran Online</h2>
+                <p>Ikuti 4 langkah mudah berikut untuk menjadi bagian dari kampus kami</p>
+            </div>
+            <div class="alur-steps">
+                <div class="step-item">
+                    <div class="step-num">1</div>
+                    <h4>Buat Akun</h4>
+                    <p class="step-description">Isi formulir registrasi awal menggunakan email dan nomor WhatsApp aktif.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-num">2</div>
+                    <h4>Lengkapi Berkas</h4>
+                    <p class="step-description">Unggah scan KTP/Kartu Pelajar, ijazah/rapor, dan pas foto terbaru.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-num">3</div>
+                    <h4>Seleksi & Tes</h4>
+                    <p class="step-description">Ikuti ujian seleksi online sesuai jadwal gelombang yang dipilih.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-num">4</div>
+                    <h4>Daftar Ulang</h4>
+                    <p class="step-description">Lakukan pembayaran daftar ulang dan dapatkan Nomor Induk Mahasiswa (NIM).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-columns">
+            <section class="footer-column">
+                <h2>Tentang Kami</h2>
+                <p>Panitia Penerimaan Mahasiswa Baru (PMB) Kampus membantu calon mahasiswa mengenal program studi dan proses pendaftaran.</p>
+            </section>
+            <section class="footer-column">
+                <h2>Informasi PMB</h2>
+                <p>Tahun Akademik 2027/2028</p>
+                <p>Pendaftaran Gelombang 1 telah dibuka.</p>
+            </section>
+            <section class="footer-column">
+                <h2>Bantuan</h2>
+                <p>Tanyakan seputar pendaftaran, jadwal, dan program studi kepada asisten virtual PMB.</p>
+                <button class="footer-chat-link" id="footerChatButton" type="button">Tanya Asisten PMB</button>
+            </section>
+            <nav class="footer-column footer-links" aria-label="Tautan footer">
+                <h2>Tautan</h2>
+                <a href="/program-studi.html">Program Studi</a>
+                <a href="/biaya.html">Biaya Kuliah</a>
+                <a href="/rpl.html">Program RPL</a>
+                <a href="#jadwal">Jadwal Pendaftaran</a>
+                <a href="#alur">Alur Pendaftaran</a>
+            </nav>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Panitia Penerimaan Mahasiswa Baru (PMB) Kampus.
+        </div>
+    </footer>
+
+    <!-- Tombol & Widget Chat AI -->
+    <button class="chat-toggle-btn" id="chatToggleButton" type="button" aria-controls="chatWidget" aria-expanded="false" aria-haspopup="dialog">
+        <span class="chat-toggle-icon" aria-hidden="true">✦</span>
+        <span>Tanya Asisten PMB</span>
+    </button>
+
+    <div class="chat-widget" id="chatWidget" role="dialog" aria-labelledby="chatTitle" aria-modal="false" aria-hidden="true">
+        <div class="chat-header">
+            <div class="chat-identity">
+                <div class="chat-avatar" aria-hidden="true">PMB</div>
+                <div class="chat-identity-copy">
+                    <h2 id="chatTitle">Asisten PMB</h2>
+                    <p><span class="chat-status-dot" aria-hidden="true"></span>Siap membantu</p>
+                </div>
+            </div>
+            <button class="close-chat" id="closeChatButton" type="button" aria-label="Tutup chat">&times;</button>
+        </div>
+        <div class="chat-box" id="chatBox" role="log" aria-live="polite" aria-relevant="additions">
+            <div class="message bot-message welcome-message">Assalamu'alaikum! Saya asisten virtual PMB Universitas Muhammadiyah Banten. Silakan tanyakan program studi, jadwal, biaya, atau cara pendaftaran.</div>
+            <div class="chat-suggestions" id="chatSuggestions">
+                <p>Pertanyaan yang sering ditanyakan</p>
+                <div class="chat-suggestion-list">
+                    <button class="chat-suggestion" type="button" data-question="Apa saja program studi yang tersedia?">Program studi</button>
+                    <button class="chat-suggestion" type="button" data-question="Bagaimana jadwal pendaftaran 2027/2028?">Jadwal PMB</button>
+                    <button class="chat-suggestion" type="button" data-question="Berapa biaya kuliah?">Biaya kuliah</button>
+                    <button class="chat-suggestion" type="button" data-question="Bagaimana alur pendaftarannya?">Cara daftar</button>
+                </div>
+            </div>
+        </div>
+        <p class="chat-footer-note">Jawaban berdasarkan informasi PMB di website</p>
+        <div class="input-area">
+            <input type="text" id="userInput" placeholder="Tulis pertanyaanmu..." aria-label="Tulis pertanyaanmu" autocomplete="off">
+            <button id="sendButton" type="button" aria-label="Kirim pertanyaan">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M22 2 11 13"></path>
+                    <path d="m22 2-7 20-4-9-9-4Z"></path>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <script src="/js/script.js"></script>
+
+</body>
+</html>
